@@ -1,1 +1,2 @@
-# Bootstrap-Inputs
+#OUTPUT:
+     https://karthikaarumugam2021.github.io/Bootstrap-Inputs/
